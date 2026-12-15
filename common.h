@@ -26,7 +26,7 @@ struct TreeNode {
     TreeNode* right;
 };
 
-// ===== Linked List: Abdulmuhsen =====
+
 class GameList {
 public:
     GameList();
@@ -40,7 +40,7 @@ private:
     ListNode* head;
 };
 
-// ===== BST (keyed by id): Alhussien =====
+
 class GameBST {
 public:
     GameBST();
@@ -54,7 +54,7 @@ private:
     TreeNode* root;
 };
 
-// ===== Queue (waiting list): Sarah =====
+
 class WaitQueue {
 public:
     WaitQueue();
@@ -72,7 +72,7 @@ private:
     int count;
 };
 
-// ===== Stack (return history): Malak =====
+
 class ReturnStack {
 public:
     ReturnStack();
@@ -88,7 +88,7 @@ private:
     Node* top;
 };
 
-// ===== Menu + Validation: Jana =====
+
 void showMenu();
 int readInt(const std::string& prompt, int minValue, int maxValue);
 std::string readText(const std::string& prompt);      // rejects empty input
