@@ -104,5 +104,5 @@ g++ -std=c++17 main.cpp GameList.cpp GameBST.cpp WaitQueue.cpp ReturnStack.cpp -
 
 | Developer | Responsibilities |
 | :--- | :--- |
-| **Alhussein Alaa Abdulhadi** | Binary Search Tree (`GameBST.cpp`), LIFO Return Stack (`ReturnStack.cpp`), Interactive C++ GUI Dashboard (`gui_main.cpp`), Shared Header (`common.h`) & System Integration | & Testing
+| **Alhussein Alaa Abdulhadi** | Binary Search Tree (`GameBST.cpp`), LIFO Return Stack (`ReturnStack.cpp`), Interactive C++ GUI Dashboard (`gui_main.cpp`), Shared Header (`common.h`) & System Integration & Testing |
 | **Abdul-Muhsin Ahmed Abdul Mohsen** | Singly Linked List Inventory (`GameList.cpp`), FIFO Waitlist Queue (`WaitQueue.cpp`), Console Menu, Input Validation, Insertion Sort (`main.cpp`) & Testing |
